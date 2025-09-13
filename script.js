@@ -1,0 +1,1 @@
+// Your calculator + optimizer JS logic pasted here (unchanged from previous index.html)
